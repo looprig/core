@@ -1,6 +1,6 @@
 module github.com/looprig/core
 
-go 1.26.10
+go 1.26.11
 
 tool (
 	github.com/securego/gosec/v2/cmd/gosec

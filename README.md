@@ -127,7 +127,7 @@ release is published before any dependent names it.
 
 ## Development
 
-The module targets Go 1.26.10.
+The module targets Go 1.26.11.
 
 ```sh
 GOWORK=off go test ./...   # standalone, against the pinned go.mod
